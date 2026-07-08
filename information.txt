@@ -1,0 +1,247 @@
+1. Poosible to change property values in runtime ?
+
+-> approchus:
+   1 possible we can changes runtime property values but after changes it take old value once restart the server it will take new value.
+   2 use backend DB to assign property value it will work dynamicaly in runtime
+   3 use extranal propery file in runtime we can reload the config property it will take new value
+   4 use spring cloud config
+
+
+    
+	
+http://localhost:8080/mail/properties
+
+
+
+
+mailRequest
+
+{ "recipients":[{"name":"Rashwath","email":"rashwathjk99@gmail.com"}], "subject":"Test","content":"Hello" }
+
+file   sample.pdf
+
+
+
+
+
+
+
+
+
+
+
+
+====================================================================================================
+
+Dear Sir/Madam,
+ 
+I am writing to express my interest in a Software Engineer position at your organization.
+ 
+I am a Software Engineer with 3 years of hands-on experience in developing scalable web and mobile applications using Java, Spring Boot, Microservices, and REST APIs, along with frontend development using React.js, JavaScript, HTML5, and CSS3. I have worked across fintech and utility domains, delivering production-grade solutions in Agile environments.
+ 
+Here's a quick snapshot of my profile:
+ 
+• Total Experience: 3 Years
+• Current CTC: 6.9LPA
+• Expected CTC: As per industry standard
+• Notice Period: Immediate Joiner
+ 
+Key Skills:
+• Backend: Java 8, Spring Boot, Hibernate, Microservices, REST APIs, MySQL, PostgreSQL, JWT, CI/CD (Jenkins/GitLab)
+• Frontend: React.js, JavaScript, HTML5, CSS3, jQuery, Bootstrap
+• Tools & Practices: Git, Maven, Postman, Agile/Scrum
+ 
+I am confident that my full-stack technical background and problem-solving ability would be a great fit for your team. I have attached my resume for your kind consideration.
+ 
+Looking forward to the opportunity to connect.
+ 
+Warm regards,
+Rashwath J
+Software Engineer
+Phone: +91 76191 51467
+Email: rashwathjk@gmail.com
+
+
+===========================================================================================================
+
+1 mailRequest
+
+
+{
+
+  "recipients": [
+
+    {
+
+      "name": "Rashwath J",
+
+      "email": "rashwathjk99@gmail.com"
+
+    },
+	{
+
+      "name": "Veda",
+
+      "email": "vedaaiholli@gmail.com"
+
+    },
+	{
+
+      "name": "Yashodha J",
+
+      "email": "yashodha.jayakrishna@gmail.com"
+
+    }
+
+  ],
+
+  "subject": "Application for Software Engineer Role – Java Full Stack Developer | 3 Years Experience | Immediate Joiner",
+
+  "content": "<!DOCTYPE html>
+
+<html>
+
+<head>
+
+  <meta charset='UTF-8'>
+
+</head>
+
+
+
+<body style='font-family: Arial, sans-serif; background-color:#f9f9f9; padding:20px;'>
+
+
+
+  <div style='max-width:600px; margin:auto; background:#ffffff; padding:25px; border-radius:10px; border:1px solid #e0e0e0;'>
+
+
+
+    <p>Dear name-replace,</p> 
+
+
+
+    <p>
+
+      I am writing to express my interest in a <b>Software Engineer</b> position at your organization.
+
+    </p>
+
+
+
+    <p>
+
+      I am a Software Engineer with <b>3 years of hands-on experience</b> in developing scalable web and mobile applications using
+
+      <b>Java, Spring Boot, Microservices, and REST APIs</b>, along with frontend development using
+
+      <b>React.js, JavaScript, HTML5, and CSS3</b>. I have worked across fintech and utility domains, delivering production-grade solutions in Agile environments.
+
+    </p>
+
+
+
+    <h3 style='color:#2c3e50;'>Profile Snapshot</h3>
+
+    <ul>
+
+      <li><b>Total Experience:</b> 3 Years</li>
+
+      <li><b>Current CTC:</b> 6.9 LPA</li>
+
+      <li><b>Expected CTC:</b> As per industry standard</li>
+
+      <li><b>Notice Period:</b> Immediate Joiner</li>
+
+    </ul>
+
+
+
+    <h3 style='color:#2c3e50;'>Key Skills</h3>
+
+    <ul>
+
+      <li><b>Backend:</b> Java 8, Spring Boot, Hibernate, Microservices, REST APIs, MySQL, PostgreSQL, JWT, CI/CD (Jenkins/GitLab)</li>
+
+      <li><b>Frontend:</b> React.js, JavaScript, HTML5, CSS3, jQuery, Bootstrap</li>
+
+      <li><b>Tools & Practices:</b> Git, Maven, Postman, Agile/Scrum</li>
+
+    </ul>
+
+
+
+    <p>
+
+      I am confident that my full-stack technical background and problem-solving ability would be a great fit for your team.
+
+      I have attached my resume for your kind consideration.
+
+    </p>
+
+
+
+    <p>
+
+      Looking forward to the opportunity to connect.
+
+    </p>
+
+
+
+    <br>
+
+
+
+    <p>
+
+      Warm regards,<br>
+
+      <b>Rashwath J</b><br>
+
+      Software Engineer<br>
+
+      📞 +91 76191 51467<br>
+
+      📧 <a href='mailto:rashwathjk@gmail.com'>rashwathjk@gmail.com</a>
+
+    </p>
+
+
+
+  </div>
+
+
+
+</body>
+
+</html>"
+
+}
+
+
+2. file
+========================================================================================================================
+
+String contentFinal = content.replace("{{name}}", recipient.getName());
+
+
+
+
+
+termux ip : 192.168.43.224
+
+
+http://192.168.43.224:8080/api/your-endpoint
+
+
+
+http://localhost:8080/mail/send
+
+
+http://192.168.43.224:8080/mail/send
+
+
+http://192.168.43.58:8080/mail/send
+
+
